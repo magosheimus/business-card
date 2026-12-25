@@ -1,0 +1,38 @@
+body {
+    margin: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color: #b1fe22;
+
+    /* moldura */
+    border-bottom: 16px groove #70a70a;
+    border-top: 16px ridge #70a70a;
+    border-left: 16px ridge #70a70a;
+    border-right: 16px groove #70a70a;
+    border-radius: 6px;
+
+    /* background starry space*/
+    background-color:rgb(8, 8, 4);
+    background-image:
+    radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
+    radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
+    radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px),
+    radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 2px, transparent 30px);
+    background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px;
+    background-position: 105px -225px, -115px -65px, 130px 270px, 70px 100px;
+
+    box-shadow: 2px 2px 2px 1px rgba(0, 0, 0, 0.2);
+}
